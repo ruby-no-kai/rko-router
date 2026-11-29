@@ -2,7 +2,7 @@
 <% jump_host = ENV.fetch('JUMP_HOST', 'jump.rko-router.invalid') %>
 <% platform = ENV.fetch("RKO_ROUTER_PLATFORM", "heroku") %>
 <% stdout = platform == 'heroku' ? 'logs/nginx/access.log' : '/dev/stdout' %>
-<% current_year = 2026 %>
+<% current_year = 2027 %>
 
 <% if platform == 'heroku' %>
 daemon off;
