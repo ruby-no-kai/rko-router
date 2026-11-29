@@ -1,7 +1,7 @@
 require_relative "./spec_helper"
 
 describe "http://rubykaigi.org" do
-  LATEST_YEAR = "2026"
+  LATEST_YEAR = "2027"
   HOSTED_YEARS = [
     *(2006..2020),
     '2020-takeout',
